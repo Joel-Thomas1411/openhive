@@ -107,7 +107,7 @@ function AuthForm() {
       }
     }
 
-    // If no auth event fires quickly, show the normal form
+    // If no auth event fires quickly, show the normal form.
     // Use longer timeout when we have a code or hash tokens to process (needs network roundtrip)
     const needsAuthProcessing = !!code || hasHashTokens
     const timeout = setTimeout(() => {
