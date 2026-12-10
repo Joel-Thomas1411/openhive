@@ -9,7 +9,7 @@ export function useNotifications() {
   const { user, workspace, currentChannelId } = useAppStore()
   const permissionRef = useRef<NotificationPermission>('default')
 
-  // Request notification permission.
+  // Request notification permission
   useEffect(() => {
     if (typeof window === 'undefined' || !('Notification' in window)) return
 
