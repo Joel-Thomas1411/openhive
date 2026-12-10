@@ -719,7 +719,7 @@ function AuthForm() {
       <Card className="max-w-sm w-full">
         <CardHeader className="text-center">
           <MessageSquare className="mx-auto h-10 w-10 text-primary mb-2" />
-          <CardTitle className="text-2xl">OpenHive</CardTitle>
+          <CardTitle className="text-2xl">Code-Share</CardTitle>
         </CardHeader>
         <CardContent>
           {inviteBanner}

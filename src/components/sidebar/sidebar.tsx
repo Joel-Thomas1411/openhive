@@ -359,7 +359,7 @@ export function Sidebar({ onNavigate }: SidebarProps) {
             <div className="h-7 w-7 rounded-lg flex items-center justify-center text-white text-xs font-bold" style={{ background: '#7C5CFC' }}>
               {(workspace?.name || 'O')[0]?.toUpperCase()}
             </div>
-            <span className="font-[800] text-[16px] truncate" style={{ color: '#2D2B3D' }}>{workspace?.name || 'OpenHive'}</span>
+            <span className="font-[800] text-[16px] truncate" style={{ color: '#2D2B3D' }}>{workspace?.name || 'Code-Share'}</span>
           </button>
           <button
             onClick={() => setDmDialogOpen(true)}
