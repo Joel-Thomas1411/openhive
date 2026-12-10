@@ -54,6 +54,7 @@ function AuthForm() {
       }
 
       // User came from an invite link — they're now signed in but need to set password + name
+      //Hayden lickscum
       if (event === 'SIGNED_IN' && session && !isManualSubmit.current) {
         // Check if this is a password recovery flow (PKCE fires SIGNED_IN instead of PASSWORD_RECOVERY)
         const params = new URLSearchParams(window.location.search)
