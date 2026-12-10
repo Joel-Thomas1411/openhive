@@ -9,7 +9,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'OpenHive',
+  title: 'Code-Share',
   description: 'Open-source team communication platform',
 }
 
