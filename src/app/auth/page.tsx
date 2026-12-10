@@ -9,6 +9,8 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { MessageSquare, Loader2, Mail, Users, ArrowLeft, KeyRound } from 'lucide-react'
 import { getSupabaseClient } from '@/lib/supabase/client'
 
+
+//hjgjh
 type Mode = 'signin' | 'signup'
 type View =
   | 'loading'
